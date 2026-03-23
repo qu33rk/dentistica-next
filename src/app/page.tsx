@@ -1,12 +1,14 @@
+import dynamic from "next/dynamic";
 import { HeroSection } from "@/components/sections/hero";
-import { ServicesSection } from "@/components/sections/services";
-import { AboutSection } from "@/components/sections/about";
-import { ProcessSection } from "@/components/sections/process";
-import { GallerySection } from "@/components/sections/gallery";
-import { CTABannerSection } from "@/components/sections/cta-banner";
-import { StorySection } from "@/components/sections/story";
-import { TestimonialsSection } from "@/components/sections/testimonials";
-import { ContactMapSection } from "@/components/sections/contact-map";
+
+const ServicesSection = dynamic(() => import("@/components/sections/services").then(m => m.ServicesSection));
+const AboutSection = dynamic(() => import("@/components/sections/about").then(m => m.AboutSection));
+const ProcessSection = dynamic(() => import("@/components/sections/process").then(m => m.ProcessSection));
+const GallerySection = dynamic(() => import("@/components/sections/gallery").then(m => m.GallerySection));
+const CTABannerSection = dynamic(() => import("@/components/sections/cta-banner").then(m => m.CTABannerSection));
+const StorySection = dynamic(() => import("@/components/sections/story").then(m => m.StorySection));
+const TestimonialsSection = dynamic(() => import("@/components/sections/testimonials").then(m => m.TestimonialsSection));
+const ContactMapSection = dynamic(() => import("@/components/sections/contact-map").then(m => m.ContactMapSection));
 
 export default function Home() {
   return (

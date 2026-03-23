@@ -7,6 +7,8 @@ import { Footer } from "@/components/footer";
 const inter = Inter({
   variable: "--font-sans",
   subsets: ["latin", "latin-ext"],
+  display: "swap",
+  preload: true,
 });
 
 export const metadata: Metadata = {

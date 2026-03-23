@@ -128,3 +128,36 @@
     @apply font-sans overflow-x-hidden;
   }
 }
+
+/* Hero CSS animations — no JS hydration flash */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-bounce {
+  0%, 100% { transform: translateY(0) translateX(-50%); }
+  50% { transform: translateY(8px) translateX(-50%); }
+}
+
+.animate-hero-1 {
+  animation: hero-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-hero-2 {
+  animation: hero-fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+}
+.animate-hero-3 {
+  animation: hero-fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+.animate-hero-4 {
+  animation: hero-fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both;
+}
+.animate-hero-bounce {
+  animation: hero-bounce 2.5s ease-in-out infinite;
+}
