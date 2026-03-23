@@ -80,7 +80,7 @@ export function HeroSection() {
               {index > 0 && (
                 <div className="absolute left-0 top-1/2 -translate-y-1/2 w-px h-10 bg-white/10" />
               )}
-              <div className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight whitespace-nowrap">
                 {stat.value}
               </div>
               <div className="mt-1.5 text-sm text-white/40 font-light">{stat.label}</div>
